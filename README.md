@@ -5,6 +5,24 @@ what needs you today, what needs a reply, and what is just for your information.
 
 All people, companies and emails in this repo are fake.
 
+## Demo video
+
+[Watch the demo (about 55 seconds)](video/demo.mp4)
+
+<details><summary>Transcript (the video has captions and no sound)</summary>
+
+- 0:00 Inbox triage: Claude labels each email and writes a daily digest
+- 0:04 The prompt: five labels, needs a reply, urgent. Email text is treated as data
+- 0:11 One run on 40 fake emails
+- 0:14 Claude reads all 40 emails (sped up)
+- 0:19 Three digests, one per day, are built and sent
+- 0:26 Dec 14: urgent items first, including a real quote request written in all caps
+- 0:32 Dec 15: an upset customer, a flooded break room and a quote deadline
+- 0:39 Dec 16: a customer about to go to a competitor is flagged
+- 0:46 Test run: 39 of 40 labels matched my answer key, after one prompt change tested on the same emails
+
+</details>
+
 ## The problem
 A small business owner's inbox mixes paying customers with bills, newsletters and scams. A new lead or an angry
 customer can sit under the noise until it's too late. One short summary a day puts the urgent things first.
@@ -65,6 +83,8 @@ right on 2 of 3 days.
 
 **What it got wrong:**
 - A customer asking to have a receipt resent was labeled billing. My key says support.
+- In the run shown in the video, one summary added the wrong year to a due date ("January 9, 2026"); the email only
+  said "Jan 9".
 - Two emails were flagged urgent that my key says are not: that receipt request (needed by Friday) and a customer who
   was happy again but expected a bill credit.
 
